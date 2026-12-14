@@ -1,0 +1,155 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "hello there", "hey bot", "is anyone there"],
+      "responses": [
+        "Hello! Welcome to ShopEase support. How can I help you today?",
+        "Hi there! I can help with orders, refunds, shipping and payments. What do you need?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "talk to you later", "that is all", "i am done", "have a nice day"],
+      "responses": [
+        "Goodbye! Thanks for shopping with ShopEase.",
+        "Bye! Come back anytime if you need help."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thanks a lot", "that was helpful", "great thanks", "appreciate it"],
+      "responses": [
+        "You're welcome! Is there anything else I can help with?",
+        "Happy to help! Let me know if you have more questions."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": ["who are you", "what are you", "are you a robot", "are you a human", "what is your name", "what can you do"],
+      "responses": [
+        "I'm ShopEase Assistant, an AI chatbot. I can answer questions about orders, shipping, returns, refunds, payments and your account."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "track my order", "order status", "check my order", "has my order shipped", "i have not received my order", "track package", "order tracking"],
+      "responses": [
+        "You can track your order under My Account > My Orders, or use the tracking link in your confirmation email. Tracking updates within 24 hours of dispatch."
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": ["cancel my order", "i want to cancel an order", "how do i cancel", "stop my order", "cancel purchase"],
+      "responses": [
+        "You can cancel an order from My Account > My Orders > Cancel, as long as it hasn't shipped yet. If it has shipped, you can refuse delivery or return it."
+      ]
+    },
+    {
+      "tag": "refund_policy",
+      "patterns": ["refund policy", "i want a refund", "how do i get a refund", "can i get my money back", "refund for my order", "money back"],
+      "responses": [
+        "You can request a refund within 30 days of delivery for unused items in original packaging. Go to My Account > My Orders > Request Refund."
+      ]
+    },
+    {
+      "tag": "refund_timeline",
+      "context_filter": ["refund_policy", "cancel_order", "return_policy"],
+      "patterns": ["how long will it take", "when will i get my money", "how many days", "how long does that take", "when will it be processed", "and how long for that"],
+      "responses": [
+        "Refunds are processed within 2 days of us receiving your item, and the money reaches your account in 5-7 business days depending on your bank."
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["return policy", "how do i return an item", "i want to return a product", "can i return this", "return my order", "send item back", "exchange a product"],
+      "responses": [
+        "Items can be returned within 30 days of delivery. Open My Account > My Orders > Return Item, print the prepaid label and hand the parcel to the courier."
+      ]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["shipping charges", "how much is shipping", "delivery fee", "is shipping free", "do you offer free delivery", "shipping cost"],
+      "responses": [
+        "Shipping is free on orders above Rs. 499. Below that, a flat fee of Rs. 49 applies."
+      ]
+    },
+    {
+      "tag": "delivery_time",
+      "patterns": ["how long does delivery take", "when will my order arrive", "delivery time", "estimated delivery date", "how many days for shipping", "how fast is delivery"],
+      "responses": [
+        "Standard delivery takes 3-5 business days. Express delivery (available in major cities) takes 1-2 business days."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["what payment methods do you accept", "can i pay by card", "do you accept upi", "cash on delivery", "payment options", "how can i pay", "do you accept net banking"],
+      "responses": [
+        "We accept credit/debit cards, UPI, net banking, popular wallets and Cash on Delivery (for orders up to Rs. 5,000)."
+      ]
+    },
+    {
+      "tag": "payment_failed",
+      "patterns": ["my payment failed", "money deducted but order not placed", "payment not going through", "transaction failed", "payment error", "amount debited but no order"],
+      "responses": [
+        "Sorry about that! If money was deducted, it is automatically refunded within 5-7 business days. You can also retry with a different payment method."
+      ]
+    },
+    {
+      "tag": "discount_codes",
+      "patterns": ["do you have any coupons", "discount code", "promo code not working", "how do i apply a coupon", "any offers available", "sale going on"],
+      "responses": [
+        "You can enter a promo code at checkout in the 'Apply Coupon' box. Active offers are listed on the Offers page. Note that each code has its own expiry and minimum order value."
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": ["is this item in stock", "product out of stock", "when will it be available again", "is this product available", "restock date"],
+      "responses": [
+        "Stock status is shown on each product page. For out-of-stock items, tap 'Notify Me' and we'll email you as soon as it's back."
+      ]
+    },
+    {
+      "tag": "account_password",
+      "patterns": ["i forgot my password", "reset my password", "cannot log in", "unable to login", "change my password", "login problem"],
+      "responses": [
+        "Click 'Forgot Password' on the login page, enter your registered email, and we'll send you a reset link that is valid for 30 minutes."
+      ]
+    },
+    {
+      "tag": "change_address",
+      "patterns": ["change my delivery address", "update shipping address", "wrong address entered", "i want to edit my address", "ship to a different address"],
+      "responses": [
+        "You can edit the address under My Account > Addresses. For an order already placed, it can be changed only before it ships - contact support quickly."
+      ]
+    },
+    {
+      "tag": "warranty",
+      "patterns": ["does this product have a warranty", "warranty information", "how do i claim warranty", "product is defective", "item is damaged", "received a broken product"],
+      "responses": [
+        "Most electronics carry a 1-year manufacturer warranty. For a damaged or defective item, raise a request within 7 days of delivery with a photo and we'll replace it."
+      ]
+    },
+    {
+      "tag": "business_hours",
+      "patterns": ["what are your working hours", "when are you open", "customer care timings", "support hours", "are you open on sunday"],
+      "responses": [
+        "Our support team is available Monday to Saturday, 9 AM to 8 PM IST. This chatbot is available 24/7."
+      ]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": ["how can i contact you", "customer care number", "support email", "phone number", "contact details", "how do i reach support"],
+      "responses": [
+        "You can reach us at support@shopease.example or call 1800-123-4567 (toll free), Monday to Saturday, 9 AM - 8 PM."
+      ]
+    },
+    {
+      "tag": "human_agent",
+      "patterns": ["talk to agent", "i want to speak to a human", "connect me to customer care", "real person please", "speak to a representative", "talk to someone"],
+      "responses": [
+        "I'll connect you with a human agent. Please email support@shopease.example or call 1800-123-4567 and mention your order number for faster help."
+      ]
+    }
+  ]
+}
